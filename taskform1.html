@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>My feedback form</h1>
+    <form>
+      <fieldset>
+        <label for="name">name</label>
+        <input type="text" id="name" name="name">
+        <br>
+        <label for="email">email</label>
+        <input type="email" id="email" name="email">
+        <br>
+        <label for="password">password</label>
+        <input type="password" id="password" name="password">
+        <br>
+        <label for="emotions">please check all the emotions that qpply to you:</label><br>
+        <input type="checkbox" name="emotions" value="angry">
+        <label for="emotions">angry</label><br>
+        <input type="checkbox" name="emotions" value="sad">
+        <label for="emotions">sad</label><br>
+        <input type="checkbox" name="emotions" value="happy">
+        <label for="emotions">happy</label><br>
+        <input type="checkbox" name="emotions" value="ambivalent">
+        <label for="emotions">ambivalent</label><br>
+        <br>
+        <label for="service">how satisfied were you with our service?</label><br>
+        <input type="radio" name="service" id="very satisfied">
+        <label for="service">very satisfied</label><br>
+         <input type="radio" name="service" id="satisfied">
+        <label for="service">satisfied</label><br>
+        <input type="radio" name="service" id="didn*t care">
+        <label for="service">didn*t care</label><br>
+        <input type="radio" name="service" id="dissatisfied">
+        <label for="service">dissatisfied</label><br>
+        <input type="radio" name="service" id="very dissatisfied">
+        <label for="service">very dissatisfied</label><br>
+        <label for="comment">further comment</label>
+        <textarea name="comment" id="comment" ></textarea><br>
+        <label for="photo">bio photo</label>
+        <input type="file" name="photo"><br>
+        <label for="location">location visited:</label>
+        <select name="location" id="location">
+            <option value="">select location</option>
+            <option value="cairo">cairo</option>
+            <option value="alex">alex</option>
+            <option value="giza">giza</option>
+        </select><br>
+       <input type="submit">
+      </fieldset>
+    </form>
+</body>
+</html>
